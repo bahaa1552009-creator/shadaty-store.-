@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHADATY STORE</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,Arial;
+ background:#090909;
+ color:white;
+ text-align:center;
+}
+header{
+ padding:35px 15px;
+ background:linear-gradient(135deg,#17120a,#30210a);
+ border-bottom:2px solid #d6a83d;
+}
+h1{color:#e6bd55;font-size:32px}
+header p{color:#ccc}
+.container{max-width:600px;margin:25px auto;padding:15px}
+input{
+ width:100%;padding:15px;margin:10px 0;
+ border:1px solid #b58a2c;border-radius:10px;
+ background:#171717;color:white;font-size:16px;
+}
+.package{
+ background:#171717;
+ border:1px solid #8d6a20;
+ border-radius:15px;
+ padding:20px;
+ margin:15px 0;
+}
+.package h2{color:#e6bd55}
+.price{font-size:19px;margin:12px}
+button{
+ background:linear-gradient(135deg,#e6bd55,#99701d);
+ border:0;border-radius:10px;
+ padding:13px 25px;
+ font-weight:bold;font-size:16px;
+ color:#111;cursor:pointer;
+}
+footer{padding:25px;color:#aaa}
+</style>
+</head>
+<body>
+
+<header>
+<h1>💎 SHADATY STORE 💎</h1>
+<p>👑 متجر شداتي لشحن PUBG MOBILE 👑</p>
+<p>أفضل تجربة لطلب الشحن</p>
+</header>
+
+<div class="container">
+
+<h2>🎮 اطلب شحنتك الآن</h2>
+
+<input id="player" placeholder="اكتب Player ID">
+
+<div class="package">
+<h2>💎 30 UC</h2>
+<div class="price">30 جنيه</div>
+<button onclick="order('30 UC','30 جنيه')">اطلب الآن</button>
+</div>
+
+<div class="package">
+<h2>💎 60 UC</h2>
+<div class="price">60 جنيه</div>
+<button onclick="order('60 UC','60 جنيه')">اطلب الآن</button>
+</div>
+
+<div class="package">
+<h2>💎 300 UC</h2>
+<div class="price">255 جنيه</div>
+<button onclick="order('300 UC','255 جنيه')">اطلب الآن</button>
+</div>
+
+<div class="package">
+<h2>💎 600 UC</h2>
+<div class="price">تسعيرة خاصة</div>
+<button onclick="order('600 UC','تسعيرة خاصة')">اطلب السعر</button>
+</div>
+
+<div class="package">
+<h2>💎 1500 UC</h2>
+<div class="price">تسعيرة خاصة</div>
+<button onclick="order('1500 UC','تسعيرة خاصة')">اطلب السعر</button>
+</div>
+
+<div class="package">
+<h2>💎 3000 UC</h2>
+<div class="price">تسعيرة خاصة</div>
+<button onclick="order('3000 UC','تسعيرة خاصة')">اطلب السعر</button>
+</div>
+
+</div>
+
+<footer>
+💎 SHADATY STORE 💎
+<p>شكراً لثقتكم بنا ❤️</p>
+</footer>
+
+<script>
+function order(packageName,price){
+ const id=document.getElementById('player').value.trim();
+
+ if(!id){
+  alert('من فضلك اكتب Player ID الأول');
+  return;
+ }
+
+ const message=
+ `السلام عليكم، عايز أطلب شحن من متجر شداتي 💎
+الباقة: ${packageName}
+السعر: ${price}
+Player ID: ${id}`;
+
+ const phone='201043649573';
+ window.open(
+  'https://wa.me/'+phone+'?text='+encodeURIComponent(message),
+  '_blank'
+ );
+}
+</script>
+
+</body>
+</html>
